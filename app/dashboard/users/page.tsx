@@ -208,8 +208,8 @@ export default function GuestsPage() {
           if (!isOpen) setEditingGuest(null)
         }}>
           <DialogTrigger asChild>
-            <Button size="sm" onClick={handleCreateClick}>
-              Create Guest
+            <Button className="px-3" onClick={handleCreateClick}>
+              Add
             </Button>
           </DialogTrigger>
           <DialogContent className="sm:max-w-[425px]">
